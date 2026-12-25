@@ -1,6 +1,7 @@
 """Drop-in robustness for the upstream scrapers' bare ``webdriver.Chrome()`` calls.
 
-The 9 scrapers that use Selenium do ``webdriver.Chrome()`` with no options.
+The scrapers that import Selenium (AZ, CA, DE, FL) do not start a browser at the
+moment. This covers any that calls ``webdriver.Chrome()`` with no options.
 On Apple Silicon (and most modern setups) that crashes immediately. We
 monkey-patch the constructor to:
 
