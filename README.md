@@ -85,7 +85,7 @@ For other types of law, see the [file list](https://oss-data-us.vaquill.ai/index
 <summary><b>License and credit</b></summary>
 
 - **Legal text:** public domain (*Georgia v. Public.Resource.Org*, 2020).
-- **This dataset:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) from v2026.09 onward.
+- **This dataset:** [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/).
 - **Code:** [Apache-2.0](https://github.com/Vaquill-AI/open-us-law/blob/main/LICENSE).
 - **Credit line:** Open US Law (v2026.09.1) by Vaquill AI, CC BY-NC 4.0, https://huggingface.co/datasets/vaquill/open-us-law
 
