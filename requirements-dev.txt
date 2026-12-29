@@ -1,0 +1,2 @@
+# Dependencies for running the tests: pip install -r requirements-dev.txt && pytest
+pytest>=8.0
