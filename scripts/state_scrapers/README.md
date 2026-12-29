@@ -1,6 +1,6 @@
-# State statute scrapers (all 50 states)
+# State statute scrapers (37 states)
 
-Scrapers for the compiled statutory code of every US state. Each builds
+Scrapers for the compiled statutory code of 37 US states. Each builds
 structured `Node` objects and writes them as JSONL via the local sink in
 `src/utils/utilityFunctions.py` - no database, no cloud storage, no credentials.
 
@@ -16,8 +16,11 @@ Swap `ut` / `scrapeUT` for any state (e.g. `ca` / `scrapeCA`).
 
 ## Notes
 
-- **Selenium states** (AZ, CA, DE, FL, HI, IL, KY, NM, SD, UT, VA) need
-  Chrome/Chromium + chromedriver on PATH. The other 39 use plain HTTP.
+- **Selenium package**: every scraper needs it installed, because
+  `src/utils/scrapingHelpers.py` imports it. It is in `requirements.txt`.
+- **Selenium states** (AZ, CA, DE, FL) also import it directly. No state
+  scraper starts a browser at the moment, so Chrome and chromedriver are not
+  needed.
 - **US-only sources**: some state sites serve US traffic only. Run those
   scrapers from a US host.
 - Output: one JSONL file per state at `$OUT_DIR/us_<state>_statutes.jsonl`,

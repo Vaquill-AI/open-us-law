@@ -130,7 +130,8 @@ OUT_DIR=./data python -m src.scrapers.us.states.ks.statutes.scrapeKS
 | Constitutions | [scripts/constitutions](https://github.com/Vaquill-AI/open-us-law/tree/main/scripts/constitutions) |
 
 - Scrapers are published for some sources, not all.
-- Some need a US connection or Chrome, and can break when a government site changes.
+- Some need a US connection, and can break when a government site changes.
+- The Utah statutes script, and the New Jersey court rules script with `--use-browser`, use Playwright. Run `playwright install chromium` first.
 - Pull requests that fix them are welcome.
 - Column names and dataset configs are on the [dataset card](https://huggingface.co/datasets/vaquill/open-us-law).
 

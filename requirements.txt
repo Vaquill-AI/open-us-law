@@ -9,11 +9,11 @@ pdfplumber>=0.11        # PDF parsing (some regulation portals)
 python-docx>=1.1        # DOCX sources (a few state regs)
 playwright>=1.40        # JS-rendered sources (run: playwright install chromium)
 
-# Added when the 50-state statute scrapers (state_scrapers/) land:
+# Added when the state statute scrapers (state_scrapers/) land:
 #   selenium
 
-# For the 50-state statute scrapers (scripts/state_scrapers/):
+# For the state statute scrapers (scripts/state_scrapers/):
 pydantic>=2.0
 tenacity>=8.0
 structlog>=24.0          # structured logging in the bulk-ingester pipeline (vaquill_pipeline)
-selenium>=4.0           # only the 11 Selenium states (+ chromedriver on PATH)
+selenium>=4.0           # every state scraper needs the package; imported directly by AZ, CA, DE, FL
